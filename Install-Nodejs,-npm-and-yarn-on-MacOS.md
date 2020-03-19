@@ -41,8 +41,7 @@ npm -v
 
 ## Install yarn
 ```sh
-# Add options to use nodebrew
-brew install yarn --without-node
+brew install yarn
 
 # Upgrad yarn
 brew upgrade yarn
