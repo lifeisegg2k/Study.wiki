@@ -43,7 +43,7 @@ npm -v
 ```sh
 brew install yarn
 
-# Upgrad yarn
+# Upgrade yarn
 brew upgrade yarn
 
 # Usage
